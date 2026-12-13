@@ -1,7 +1,7 @@
 Git and project documentation — 20 minutes
-- [ ] Create a branch named feature/aws-infrastructure.
-- [ ] Update project dependencies.
-- [ ] Add AWS configuration files.
-- [ ] Add .env.example if required.
-- [ ] Verify .gitignore excludes credentials and environment files.
-- [ ] Commit the completed infrastructure integration.
+- [ x ] Create a branch named feature/aws-infrastructure.
+- [ x ] Update project dependencies.
+- [ x ] Add AWS configuration files.
+- [ x ] Add .env.example if required.
+- [ x ] Verify .gitignore excludes credentials and environment files.
+- [ x ] Commit the completed infrastructure integration.
